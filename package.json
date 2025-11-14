@@ -17,6 +17,7 @@
     "aos": "^2.3.4",
     "framer-motion": "^12.23.12",
     "git-filter-repo": "^0.0.30",
+    "gsap": "^3.13.0",
     "lucide-react": "^0.542.0",
     "react": "^19.1.0",
     "react-dom": "^19.1.0",
