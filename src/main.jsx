@@ -34,6 +34,7 @@ import Support from './pages/Support/Support.jsx'
 import Event from './pages/Event1/Event.jsx'
 import Tours from './pages/Tour-Package/Tour.jsx'
 import BokaroTourism from './District/Bokaro-Tourism/Bokaro.jsx'
+import KodermaTourismPage from './District/Koderma-Tourism/Koderma.jsx'
 
 
 const router = createBrowserRouter([
@@ -159,6 +160,11 @@ const router = createBrowserRouter([
     {
       path: 'bokaro',
       element: <BokaroTourism />
+    },
+    {
+      path:'koderma',
+      element:<KodermaTourismPage/>
+
     },
   ]
 }
